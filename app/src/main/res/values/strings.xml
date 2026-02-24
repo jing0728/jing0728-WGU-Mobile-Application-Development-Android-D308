@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vacation Scheduler</string>
+    <string name="welcome_title">Welcome to Vacation Scheduler</string>
+    <string name="welcome_description">Plan and manage your vacations and excursions</string>
+    <string name="view_vacations">View My Vacations</string>
+    <string name="add_vacation">Add Vacation</string>
+    <string name="vacation_title">Vacation Title</string>
+    <string name="hotel_accommodation">Hotel/Accommodation</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="excursion_title">Excursion Title</string>
+    <string name="excursion_date">Excursion Date</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="set_alert">Set Alert</string>
+    <string name="start_alert">Start Alert</string>
+    <string name="end_alert">End Alert</string>
+    <string name="excursions">Excursions</string>
+    <string name="date_format_hint">MM/dd/yyyy</string>
+    <string name="enter_vacation_title">Enter vacation title</string>
+    <string name="enter_hotel_name">Enter hotel name</string>
+    <string name="enter_excursion_title">Enter excursion title</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="invalid_date_format">Please enter valid date (MM/dd/yyyy)</string>
+    <string name="end_date_after_start">End date must be after start date</string>
+    <string name="excursion_date_in_range">Excursion date must be within vacation dates</string>
+    <string name="vacation_saved">Vacation saved successfully</string>
+    <string name="excursion_saved">Excursion saved successfully</string>
+    <string name="vacation_deleted">Vacation deleted</string>
+    <string name="excursion_deleted">Excursion deleted</string>
+    <string name="cannot_delete_vacation">Cannot delete vacation with associated excursions</string>
+    <string name="delete_vacation_confirm">Are you sure you want to delete this vacation?</string>
+    <string name="delete_excursion_confirm">Are you sure you want to delete this excursion?</string>
+    <string name="alert_set">Alert set for %s</string>
+    <string name="vacation_details">Vacation Details</string>
+    <string name="share_vacation_details">Share Vacation Details</string>
+</resources>

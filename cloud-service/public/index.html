@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vacation Scheduler - WGU Capstone</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        .info-section {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .info-section h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .feature {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .feature strong {
+            color: #667eea;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .download-btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(118, 75, 162, 0.4);
+        }
+
+        .links {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+        }
+
+        .links a {
+            color: #667eea;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 500;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .tech-badge {
+            background: #e9ecef;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            color: #495057;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>📅 Vacation Scheduler</h1>
+    <p class="subtitle">WGU Software Engineering Capstone Project (D424)</p>
+
+    <div class="info-section">
+        <h2>About the App</h2>
+        <p>Vacation Scheduler is an Android mobile application that helps users plan and manage their vacations and excursions. The app provides a simple, intuitive interface for organizing travel plans, setting reminders, and sharing trip details.</p>
+    </div>
+
+    <div class="info-section">
+        <h2>✨ Key Features</h2>
+        <div class="features">
+            <div class="feature">
+                <strong>✓ Vacation Management</strong><br>
+                Create, edit, and delete vacations with dates and hotel information
+            </div>
+            <div class="feature">
+                <strong>✓ Excursion Tracking</strong><br>
+                Add activities and excursions for each vacation
+            </div>
+            <div class="feature">
+                <strong>✓ Smart Validation</strong><br>
+                Date validation ensures data integrity
+            </div>
+            <div class="feature">
+                <strong>✓ Reminders</strong><br>
+                Set notifications for vacation dates and excursions
+            </div>
+            <div class="feature">
+                <strong>✓ Share Plans</strong><br>
+                Export and share vacation details via text/email
+            </div>
+            <div class="feature">
+                <strong>✓ Local Database</strong><br>
+                Secure offline storage using Room persistence
+            </div>
+        </div>
+    </div>
+
+    <div class="note">
+        <strong>⚠️ Installation Note:</strong> This app is distributed for testing and evaluation purposes. You may need to enable "Install from Unknown Sources" in your Android device settings.
+    </div>
+
+    <center>
+        <!-- 这里改成从 Render 静态文件下载 APK -->
+        <a href="/vacation-scheduler.apk" class="download-btn" download>📱 Download APK</a>
+    </center>
+
+    <div class="info-section">
+        <h2>🛠️ Technology Stack</h2>
+        <div class="tech-stack">
+            <span class="tech-badge">Java</span>
+            <span class="tech-badge">Android Studio</span>
+            <span class="tech-badge">Room Database</span>
+            <span class="tech-badge">SQLite</span>
+            <span class="tech-badge">Material Design</span>
+            <span class="tech-badge">JUnit Testing</span>
+            <span class="tech-badge">Firebase Distribution</span>
+            <span class="tech-badge">Git/GitLab</span>
+        </div>
+    </div>
+
+    <div class="info-section">
+        <h2>📊 Requirements</h2>
+        <ul style="list-style-position: inside; color: #666;">
+            <li>Android 8.0 (API 26) or higher</li>
+            <li>~10 MB storage space</li>
+            <li>Notification permissions (for reminders)</li>
+        </ul>
+    </div>
+
+    <div class="links">
+        <strong>Project Links:</strong><br><br>
+        <a href="https://gitlab.com/wgu-gitlab-environment/student-repos/jwang104/d308-mobile-application-development-android" target="_blank">📂 GitLab Repository</a>
+        <a href="https://console.firebase.google.com/project/vacationscheduler-2791d" target="_blank">🔥 Firebase Console</a>
+    </div>
+
+    <div style="margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; text-align: center; color: #999;">
+        <p>© 2024 Jingyuan Wang | Western Governors University</p>
+        <p style="font-size: 0.9em; margin-top: 5px;">Software Engineering Capstone (D424)</p>
+    </div>
+</div>
+</body>
+</html>
